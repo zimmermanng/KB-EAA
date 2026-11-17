@@ -6,7 +6,10 @@ Dieses öffentliche Repository dient als zentrale Dateiablage für das Knowledge
 
 ## Informationen und Anmeldung zur nächsten Prüfungsrunde
 
-- Die 2. Prüfungsrunde wird voraussichtlich im Februar/März 2027 stattfinden.
+- Die 2. Prüfungsrunde findet im Februar/März 2027 statt. Folgende Termin sind bereits verfügbar:
+  - 05.02.2027 (Freitag) um 16.00 Uhr in Stuttgart. HdM Stuttgart, Raum/Adresse folgt.
+
+
 - Die 3. Prüfungsrunde dann im September/Oktober 2027.
 
 Genaue Prüfungstermine und -orte werden hier und durch IAAP-DACH bekanntgegeben.
