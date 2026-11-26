@@ -8,6 +8,7 @@ Dieses öffentliche Repository dient als zentrale Dateiablage für das Knowledge
 
 - Die 2. Prüfungsrunde findet im Februar/März 2027 statt. Folgende Termin sind bereits verfügbar:
   - 05.02.2027 (Freitag) um 16.00 Uhr in Stuttgart. HdM Stuttgart, Raum/Adresse folgt.
+  - 15.02.2027 (Montag) um 15.00 Uhr in Siegen. Universität Siegen, Kohlbettstr. 15, 57072 Siegen, Raum voraussichtlich US-F 104.
 
 
 - Die 3. Prüfungsrunde dann im September/Oktober 2027.
