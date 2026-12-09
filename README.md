@@ -1,4 +1,6 @@
-# Knowledge Badge "European Accessibility Act" (KB-EAA)  
+# Knowledge Badge "European Accessibility Act" (KB-EAA)
+
+Das Knowledge-Badge EAA (KB-EAA) richtet sich an alle Digital Accessibility Professionals und Interessierte, die sich fundierte Kenntnisse über den European Accessibility Act und dessen Umsetzung aneignen und diese nachweisen wollen.
 
 Dieses öffentliche Repository dient als zentrale Dateiablage für das Knowledge Badge "KB-EAA". Hier befinden sich alle relevanten Unterlagen, Materialien und Ressourcen.
 
